@@ -1,0 +1,18 @@
+{
+  "name": "python_chess",
+  "version": "1.0.0",
+  "title": "مكتبة python_chess للغة APL",
+  "description": "منطق الشطرنج. كلمات عربية للغة APL تلف حزمة chess.",
+  "entry": "python_chess_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chess"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_chess"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_chess"
+}
